@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CosiVibes</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm fixed-top nav-blur">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="#">CosiVibes</a>
+
+            <button id="darkModeToggle" class="dark-mode-btn">🌙</button>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SLIDER SECTION -->
+<section id="home">
+    <div id="heroCarousel" 
+         class="carousel slide carousel-fade" 
+         data-bs-ride="carousel"
+         data-bs-interval="1100">  
+
+        <!-- Indicators -->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="4"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="5"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="6"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="7"></button>
+        </div>
+
+        <!-- Slides -->
+        <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active hero-slide" 
+                 style="background-image: url('assets/images/photography-of-outdoor-cafe-in-daylight-with-smooth-lighting-ai-generated-free-photo.jpg');">
+                <div class="carousel-content">
+                    <h1 class="display-3 fw-bold slide-up">Nothing Brings People Together Like Good Food</h1>
+                    <p class="lead slide-up-delay">Experience the best taste in town</p> 
+                    <a href="#menu" class="btn btn-warning btn-lg">MAIN MENU</a>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item hero-slide" 
+                 style="background-image: url('assets/images/images (3).jpeg');">
+                <div class="carousel-content">
+                    <h1 class="display-3 fw-bold slide-up">Fresh Ingredients, Authentic Flavours</h1>
+                    <p class="lead slide-up-delay">We serve quality food every day.</p>
+                    <a href="#menu" class="btn btn-warning btn-lg">MAIN MENU</a>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item hero-slide" 
+                 style="background-image: url('assets/images/images (4).jpeg');">
+                <div class="carousel-content">
+                    <h1 class="display-3 fw-bold slide-up">Taste That You Will Always Remember</h1>
+                    <p class="lead slide-up-delay">Delicious food made with love.</p>
+                    <a href="#menu" class="btn btn-warning btn-lg">MAIN MENU</a>
+                </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-item hero-slide" 
+                 style="background-image: url('assets/images/6f62cb51138555e4a23dccb54fe49717.jpg');">
+                <div class="carousel-content">
+                    <h1 class="display-3 fw-bold slide-up">Nothing Brings People Together Like Good Food</h1>
+                    <p class="lead slide-up-delay">Experience the best taste in town</p>
+                    <a href="#menu" class="btn btn-warning btn-lg">MAIN MENU</a>
+                </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="carousel-item hero-slide" 
+                 style="background-image: url('assets/images/pexels-pixabay-262978.jpg');">
+                <div class="carousel-content">
+                    <h1 class="display-3 fw-bold slide-up">Fresh Ingredients, Authentic Flavours</h1>
+                    <p class="lead slide-up-delay">We serve quality food every day.</p>
+                    <a href="#menu" class="btn btn-warning btn-lg">MAIN MENU</a>
+                </div>
+            </div>
+
+            <!-- Slide 6 -->
+            <div class="carousel-item hero-slide" 
+                 style="background-image: url('assets/images/download (15).jpeg');">
+                <div class="carousel-content">
+                    <h1 class="display-3 fw-bold slide-up">Taste That You Will Always Remember</h1>
+                    <p class="lead slide-up-delay">Delicious food made with love.</p>
+                    <a href="#menu" class="btn btn-warning btn-lg">MAIN MENU</a>
+                </div>
+            </div>
+
+            <!-- Slide 7 -->
+            <div class="carousel-item hero-slide" 
+                 style="background-image: url('assets/images/images (5).jpeg');">
+                <div class="carousel-content">
+                    <h1 class="display-3 fw-bold slide-up">Nothing Brings People Together Like Good Food</h1>
+                    <p class="lead slide-up-delay">Experience the best taste in town</p>
+                    <a href="#menu" class="btn btn-warning btn-lg">MAIN MENU</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+
+    </div>
+</section>
+
+<!-- TODAY'S SPECIAL SECTION -->
+<section id="specials" class="py-5 today-special-section">
+    <div class="container">
+        <h2 class="fw-bold text-center section-title mb-4">Today's Specials</h2>
+
+        <div class="special-carousel-wrapper">
+
+            <!-- Scroll Buttons -->
+            <button class="scroll-btn left-btn">❮</button>
+            <button class="scroll-btn right-btn">❯</button>
+
+            <!-- Horizontal Scroll List -->
+            <div class="special-carousel">
+
+                <div class="special-card">
+                    <img src="assets/images/download.jpeg" alt="">
+                    <p>Samosa Delight</p>
+                </div>
+
+                <div class="special-card">
+                    <img src="assets/images/image-642627-1717587950.jpeg" alt="">
+                    <p>Oreo Shake</p>
+                </div>
+
+                <div class="special-card">
+                    <img src="assets/images/download (3).jpeg" alt="">
+                    <p>Kadhai Paneer</p>
+                </div>
+
+                <div class="special-card">
+                    <img src="assets/images/download (5).jpeg" alt="">
+                    <p>Veg Momo</p>
+                </div>
+
+                <div class="special-card">
+                    <img src="assets/images/download (10).jpeg" alt="">
+                    <p>Pav Bhaji</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- MENU SECTION -->
+<section id="menu" class="py-5 menu-section">
+    <div class="container">
+
+        <h2 class="text-center mb-5 fw-bold section-title">OUR MENU</h2>
+
+        <!-- SEARCH BAR -->
+        <div class="menu-search text-center mb-4">
+            <input type="text" id="menuSearch" class="menu-search-input" placeholder="🍽️ Search your favourite dish...">
+        </div>
+
+        <!-- CATEGORY FILTER BUTTONS -->
+        <div class="menu-filters text-center mb-5">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="snacks">Snacks</button>
+            <button class="filter-btn" data-filter="main-course">Main Course</button>
+            <button class="filter-btn" data-filter="chinese">Chinese</button>
+            <button class="filter-btn" data-filter="drinks">Drinks</button>
+        </div>
+
+        <!-- MENU GRID -->
+        <div class="row g-4">
+
+            <!-- Snacks -->
+            <div class="col-lg-4 col-md-6 menu-item snacks">
+                <div class="menu-card shadow-sm">
+                    <img src="assets/images/download.jpeg" class="card-img-top" alt="Samosa">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Special Samosa</h5>
+                        <p>Crispy, spicy & delicious!</p>
+                        <p class="price">₹100</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 menu-item snacks">
+                <div class="menu-card shadow-sm">
+                    <span class="best-seller">Best Seller</span>
+                    <img src="assets/images/images.jpeg" class="card-img-top" alt="Dhokla">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Dhokla</h5>
+                        <p>Soft, fluffy Gujarati special.</p>
+                        <p class="price">₹200</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 menu-item snacks">
+                <div class="menu-card shadow-sm">
+                    <img src="assets/images/download (4).jpeg" class="card-img-top" alt="Pani Puri">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Pani Puri</h5>
+                        <p>spicy, tasty pani puri lovers.</p>
+                        <p class="price">₹150</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 menu-item snacks">
+                <div class="menu-card shadow-sm">
+                    <img src="assets/images/download (8).jpeg" class="card-img-top" alt="Rolls">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Veg Rolls</h5>
+                        <p>spicy, Vegitable Rolls.</p>
+                        <p class="price">₹320</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 menu-item snacks">
+                <div class="menu-card shadow-sm">
+                    <span class="best-seller">Best Seller</span>
+                    <img src="assets/images/download (9).jpeg" class="card-img-top" alt="Vada Pav">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Vada Pav</h5>
+                        <p>spicy, mumbai style vadajiii.</p>
+                        <p class="price">₹120</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 menu-item snacks">
+                <div class="menu-card shadow-sm">
+                    <span class="best-seller">Best Seller</span>
+                    <img src="assets/images/download (10).jpeg" class="card-img-top" alt="Pav Bhaji">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Pav Bhaji</h5>
+                        <p>spicy, kuch desi hojaye.</p>
+                        <p class="price">₹180</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 menu-item snacks">
+                <div class="menu-card shadow-sm">
+                    <img src="assets/images/download (1).jpeg" class="card-img-top" alt="Dosa">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Masala Dosa</h5>
+                        <p>Authentic South Indian delight.</p>
+                        <p class="price">₹350</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Course -->
+            <div class="col-lg-4 col-md-6 menu-item main-course">
+                <div class="menu-card shadow-sm">
+                    <img src="assets/images/images (2).jpeg" class="card-img-top" alt="Paneer">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Desi Paneer</h5>
+                        <p>Rich, creamy & full of flavor!</p>
+                        <p class="price">₹300</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 menu-item main-course">
+                <div class="menu-card shadow-sm">
+                    <img src="assets\images\download (3).jpeg" class="card-img-top" alt="Paneer">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Kadhai Paneer</h5>
+                        <p>Rich, spicey & full of flavor!</p>
+                        <p class="price">₹380</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 menu-item main-course">
+                <div class="menu-card shadow-sm">
+                    <span class="best-seller">Best Seller</span>
+                    <img src="assets/images/images (1).jpeg" class="card-img-top" alt="Thali">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Veg Deluxe Thali</h5>
+                        <p>A complete nourishing meal.</p>
+                        <p class="price">₹450</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 menu-item main-course">
+                <div class="menu-card shadow-sm">
+                    <span class="best-seller">Best Seller</span>
+                    <img src="assets/images/download (2).jpeg" class="card-img-top" alt="South Indian Platter">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">South Indian Platter</h5>
+                        <p>Everything you love, in one plate!</p>
+                        <p class="price">₹550</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chinese -->
+            <div class="col-lg-4 col-md-6 menu-item chinese">
+                <div class="menu-card shadow-sm">
+                    <img src="assets/images/cuisine-1.jpg" class="card-img-top" alt="Noodles">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Veg Noodles</h5>
+                        <p>Soft, spicy & perfectly cooked.</p>
+                        <p class="price">₹300</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 menu-item chinese">
+                <div class="menu-card shadow-sm">
+                    <span class="best-seller">Best Seller</span>
+                    <img src="assets/images/download (6).jpeg" class="card-img-top" alt="Garlic Noodles">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Chilli Garlic Noodles</h5>
+                        <p>Aromatic & spicy Chinese fusion.</p>
+                        <p class="price">₹350</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 menu-item chinese ">
+                <div class="menu-card shadow-sm">
+                    <span class="best-seller">Best Seller</span>
+                    <img src="assets/images/download (7).jpeg" class="card-img-top" alt="Chilli patato">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Chilli Patato</h5>
+                        <p>spicy, desi chinese.</p>
+                        <p class="price">₹250</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 menu-item chinese">
+                <div class="menu-card shadow-sm">
+                    <img src="assets/images/download (5).jpeg" class="card-img-top" alt="Momo">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Veg Momos</h5>
+                        <p>Steamed & stuffed with love.</p>
+                        <p class="price">₹350</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Drinks -->
+            <div class="col-lg-4 col-md-6 menu-item drinks">
+                <div class="menu-card shadow-sm">
+                    <img src="assets/images/download (11).jpeg" class="card-img-top" alt="Shake">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Strawberry Shake</h5>
+                        <p>Sweet, creamy & refreshing.</p>
+                        <p class="price">₹300</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 menu-item drinks">
+                <div class="menu-card shadow-sm">
+                    <span class="best-seller">Best Seller</span>
+                    <img src="assets/images/image-642627-1717587950.jpeg" class="card-img-top" alt="Oreo Shake">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Coco Oreo Shake</h5>
+                        <p>Chocolate + Oreo = Heaven!</p>
+                        <p class="price">₹380</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 menu-item drinks">
+                <div class="menu-card shadow-sm">
+                    <img src="assets/images/download (13).jpeg" class="card-img-top" alt="Hotie Coffee">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">hotiee Coffee</h5>
+                        <p>Make people love your style </p>
+                        <p class="price">₹200</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 menu-item drinks">
+                <div class="menu-card shadow-sm">
+                    <img src="assets/images/download (14).jpeg" class="card-img-top" alt="Garam Chai">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Garam Chai</h5>
+                        <p>Chlo Kuch Chai hojaye</p>
+                        <p class="price">₹50</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 menu-item drinks">
+                <div class="menu-card shadow-sm">
+                    <span class="best-seller">Best Seller</span>
+                    <img src="assets/images/download (12).jpeg" class="card-img-top" alt="Coffee">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Cold Coffee</h5>
+                        <p>Your refreshing boost of energy.</p>
+                        <p class="price">₹330</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-5 about-section">
+        <div class="container text-center">
+            <h2 class="fw-bold section-title">About Us</h2>
+            <p class="mt-3 about-text">
+                We serve fresh, tasty & healthy food prepared with love and passion.
+                Our chefs use premium ingredients and authentic flavours.
+            </p>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="fw-bold text-center section-title">Contact Us</h2>
+
+            <form class="w-75 mx-auto contact-form mt-4">
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">Your Name</label>
+                    <input type="text" class="form-control" placeholder="Enter your name">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">Your Email</label>
+                    <input type="email" class="form-control" placeholder="Enter your email">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">Message</label>
+                    <textarea class="form-control" rows="4" placeholder="Write message..."></textarea>
+                </div>
+
+                <button class="btn btn-dark w-100">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer text-white text-center py-3">
+        <p>© 2025 My Restaurant | All Rights Reserved</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="assets/js/script.js"></script>
+
+
+<!-- GLASSMORPHISM DISH POPUP MODAL -->
+<div class="dish-modal" id="dishModal">
+    <div class="dish-modal-content glass-modal">
+
+        <span class="dish-close-btn" id="dishClose">&times;</span>
+
+        <img id="dishImage" class="dish-modal-img" alt="Dish Image">
+
+        <h2 id="dishName"></h2>
+        <p id="dishDescription"></p>
+        <h4 class="dish-price" id="dishPrice"></h4>
+
+        <button class="btn btn-warning btn-lg w-100 mt-3">Order Now</button>
+
+    </div>
+</div>
+
+</body>
+</html>

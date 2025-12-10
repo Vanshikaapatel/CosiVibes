@@ -1,0 +1,405 @@
+/* Global */
+body {
+    font-family: 'Poppins', sans-serif !important;
+}
+
+/* Navbar */
+.nav-blur {
+    background: rgba(29, 31, 32, 0.7);
+    backdrop-filter: blur(4px);
+}
+
+/* Hero Section */
+/* HERO SLIDER SECTION */
+.hero-slide {
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+/* Dark overlay */
+.hero-slide::after {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.55);
+}
+
+/* Slide content */
+.carousel-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    z-index: 2;
+}
+
+.carousel-content h1 {
+    animation: fadeInDown 1.3s ease;
+}
+
+.carousel-content p {
+    animation: fadeInUp 1.3s ease;
+}
+
+@keyframes fadeInDown {
+    from { transform: translateY(-40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeInUp {
+    from { transform: translateY(40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+
+.fade-in {
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* Section Title */
+.section-title {
+    color: #991212;
+    font-size: 2.5rem;
+}
+
+/* Menu Card */
+.menu-card {
+    border-radius: 20px;
+    transition: transform 0.3s;
+}
+
+.menu-card:hover {
+    transform: scale(1.05);
+}
+
+.price {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #e65022;
+}
+
+/* About Section */
+.about-section {
+    background: #fff4e6;
+    border-top: 4px solid #e67e22;
+}
+
+.about-text {
+    font-size: 1.1rem;
+    width: 70%;
+    margin: auto;
+}
+
+/* Footer */
+.footer {
+    background: #111;
+}
+
+/* Responsive Settings */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2.4rem; }
+    .about-text { width: 100%; }
+}
+
+/* ====== HERO TEXT MOVING ANIMATION ====== */
+
+.slide-up {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: slideUp 1s ease forwards;
+}
+
+.slide-up-delay {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: slideUp 1s ease forwards;
+    animation-delay: 0.3s;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Restart animation on each slide */
+.carousel-item.active .slide-up,
+.carousel-item.active .slide-up-delay {
+    animation: none;
+    animation: slideUp 1s ease forwards;
+}
+
+
+/* ===== TYPEWRITER TEXT EFFECT ===== */
+
+/* .typewriter {
+    color: #fff;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 3px solid #fff;
+    width: 0;
+    animation: typing 3s steps(30, end), blink .7s step-end infinite;
+}
+
+@keyframes typing {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+@keyframes blink {
+    from, to { border-color: transparent; }
+    50% { border-color: white; }
+} */
+
+
+/* -----------------------------
+      MENU LAYOUT ENHANCEMENT
+------------------------------ */
+
+.menu-section {
+    background: #fffaf5;
+    padding-top: 70px;
+}
+
+/* FILTER BUTTONS */
+.menu-filters .filter-btn {
+    background: #fff;
+    border: 2px solid #991212;
+    padding: 8px 20px;
+    margin: 5px;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.menu-filters .filter-btn:hover,
+.menu-filters .filter-btn.active {
+    background: #991212;
+    color: white;
+}
+
+/* CARD FIXES */
+.menu-card {
+    border-radius: 18px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    position: relative;
+}
+
+.menu-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Price text */
+.price {
+    color: #e65022;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Grid spacing fixed */
+.row.g-4 > div {
+    display: flex;
+}
+.menu-card {
+    flex: 1;
+}
+
+/* BEST SELLER BADGE */
+.best-seller{
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #e65022;
+    color: white;
+    padding: 6px 14px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    border-radius: 20px;
+    z-index: 5;
+    box-shadow: 0 4px 10px rgba(230, 80, 34, 0.4);
+    letter-spacing: 0.5px;
+}
+
+/* TODAY'S SPECIAL CAROUSEL */
+.today-special-section {
+    background: #fff7f0;
+    border-top: 4px solid #e67e22;
+}
+
+.special-carousel-wrapper {
+    position: relative;
+}
+
+.special-carousel {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    padding: 15px 5px;
+    scroll-behavior: smooth;
+}
+
+.special-carousel::-webkit-scrollbar {
+    display: none;
+}
+
+.special-card {
+    min-width: 150px;
+    text-align: center;
+    background: white;
+    padding: 10px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.special-card img {
+    width: 100%;
+    border-radius: 10px;
+    height: 120px;
+    object-fit: cover;
+}
+
+.special-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Scroll Buttons */
+.scroll-btn {
+    position: absolute;
+    top: 40%;
+    background: #e67e22;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 5;
+    font-size: 20px;
+}
+
+.left-btn { left: -10px; }
+.right-btn { right: -10px; }
+
+/* DARK MODE */
+.dark-mode {
+    background-color: #746c6c !important;
+    color: #f1f1f1 !important;
+}
+
+.dark-mode .navbar,
+.dark-mode .footer,
+.dark-mode .about-section {
+    background: #535050 !important;
+}
+
+.dark-mode .menu-card {
+    background: #1e1e1e;
+    color: white;
+}
+
+.dark-mode-btn {
+    background: transparent;
+    border: none;
+    font-size: 24px;
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+/* ===============================
+     GLASSMORPHISM DISH MODAL
+================================ */
+.dish-modal {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    backdrop-filter: blur(4px);
+}
+
+.glass-modal {
+    background: rgba(255, 255, 255, 0.2); /* Transparent */
+    backdrop-filter: blur(15px);          /* Frosted Blur */
+    -webkit-backdrop-filter: blur(15px);
+
+    border-radius: 20px;
+    padding: 25px;
+    width: 90%;
+    max-width: 420px;
+    text-align: center;
+
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Glass border */
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);  /* Premium shadow */
+
+    animation: popIn 0.35s ease-out;
+}
+
+/* Popup Image */
+.dish-modal-img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+/* Close Button */
+.dish-close-btn {
+    position: absolute;
+    top: 10px;
+    right: 25px;
+    font-size: 35px;
+    cursor: pointer;
+    color: white;
+}
+
+/* Price Style */
+.dish-price {
+    color: #ffcc77;
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Animation */
+@keyframes popIn {
+    from { transform: scale(0.7); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* Dark Mode Compatibility */
+.dark-mode .glass-modal {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.dark-mode .dish-price {
+    color: #ffdd99;
+}
+
+
+
